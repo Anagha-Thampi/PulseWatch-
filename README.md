@@ -43,7 +43,7 @@ Make sure you have the following installed:
 ### 2. Clone the Repository
 
 ```bash
-git clone (https://github.com/Anagha-Thampi/PulseWatch-.git)
+git clone https://github.com/Anagha-Thampi/PulseWatch-.git
 cd <PROJECT_FOLDER>
 ```
 
